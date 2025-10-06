@@ -1,0 +1,20 @@
+@font-face {
+  font-family: "Bangers";
+  src: url("src\assets\fonts\bangers-v25-latin\bangers-v25-latin-regular.woff2")
+    format("woff2");
+}
+
+@font-face {
+  font-family: "Poiret One";
+  src: url("src\assets\fonts\poiret-one-v18-latin\poiret-one-v18-latin-regular.woff2")
+    format("woff2");
+}
+
+@import "tailwindcss/preflight";
+@import "tailwindcss/utilities";
+
+@layer base {
+  body {
+    background-color: #dfdff0;
+  }
+}
